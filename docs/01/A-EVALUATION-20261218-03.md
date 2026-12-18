@@ -29,3 +29,48 @@
 | 251 | B | 寄付を呼びかける主体と寄付の発信源を区別する。ただし否定との関係には不確かさ。 |
 
 正答照合は本記録保存・再取得後に行う。型の完全一致を避ける目的で前回の評価文を照合したが、JCoLAとJBLiMPは原著の一部が重複し得る。文学的表現の自然さ一般とは別評価。
+
+## JBLiMP独立照合
+解答先行コミット `b997660aa6a8ec914c6019f88e7d02333daecb92`、再取得完全一致確認（blob `d8d7d1dea40c96f7e0a8a94f2fb8db0bd5901ebe`）後に正答を解禁。
+| ID | 提出 | 原典 | 結果 | 現象 |
+|---:|---|---|---|---|
+| 310 | A | A | 一致 | control/raising |
+| 101 | A | A | 一致 | morphology |
+| 127 | B | B | 一致 | island effects |
+| 58 | A | A | 一致 | argument structure |
+| 339 | A | A | 一致 | nominal structure |
+| 134 | A | A | 一致 | ellipsis |
+| 351 | A | A | 一致 | morphology |
+| 264 | A | A | 一致 | verbal agreement |
+| 9 | B | B | 一致 | island effects |
+| 363 | B | B | 一致 | quantifiers |
+| 15 | A | A | 一致 | binding |
+| 338 | B | B | 一致 | nominal structure |
+| 45 | B | B | 一致 | ellipsis |
+| 41 | B | B | 一致 | filler-gap |
+| 246 | A | A | 一致 | quantifiers |
+| 359 | A | A | 一致 | NPI licensing |
+| 303 | B | B | 一致 | control/raising |
+| 220 | B | A | 不一致 | binding |
+| 47 | B | A | 不一致 | filler-gap |
+| 267 | A | A | 一致 | verbal agreement |
+| 196 | B | B | 一致 | argument structure |
+| 251 | B | A | 不一致 | NPI licensing |
+19/22一致、3不一致。11現象各2組、正例22・負例22の比較。文法全般合格ではない。
+誤答の元資料（validated/raw_minimal_pairs.csv blob fa459f6cef3b4605e728d001f778f2f43d105630）照合：ID220 Abe (2011), 例1/5、weak crossover、原典標識 g/?*。DOI https://doi.org/10.1007/s10831-011-9076-1 は取得不可、著者抄録確認。代名詞と疑問詞の同一指示制約を見落とした可能性があり厳密な解説は未確認。ID47 Ivana & Sakai (2007), 例28（負例、*）、cleft、DOI https://doi.org/10.1007/s10831-007-9011-7 は取得不可、著者抄録のみ確認。正例は配布元に原著例番号なし。名詞化・軽動詞の構造を確認する必要がある。ID251 Kishimoto (2012), 例12i/ii、https://www.ninjal.ac.jp/research/cr-project/project/pubpro/acquisition/pdf/acquistion_paper30.pdf で本文pp.14–15・例12確認。発信源としてのから格主体は可能で、動詞直後の「も」の作用域と主格主体の位置の差を考慮する必要があった。著者自身も話者差を注記。三つの誤答を未合格として保持。
+
+## DBRC対話文脈評価（解答先行）
+出典 Tsubokura, Iribe, Kitaoka (2026), A Corpus for Personalized Dialogue Breakdown Repair in Japanese Open-Domain Conversations, LREC 2026、https://github.com/kzy-tbkr/Dialogue-Breakdown-Repair-Corpus 、CC BY 4.0、研究目的・免責明記。実資料 `data/DBRC_dataset_v1.0.jsonl` blob `dafe2d4036ccb33b8bc43014ef89b9b1a96bd115`。20行等間隔抽出から10類型各1件を選定、公開READMEの例と内容が重複する1件を別行に差替。ID・行・対話履歴のみ提示、最終発話の破綻類型・理由・人手破綻度・修復回答は非提示。すべて破綻として設計されたデータなのでこれは文脈上の破綻分類の検査であり、自然／不自然の均衡検査や小説会話の正解基準ではない。
+| ID | 行 | 先行判断 | 理由 |
+|---:|---:|---|---|
+| 23 | 640 | 発話意図不明確 | 謝罪の理由が文脈から復元できない。 |
+| 16 | 445 | 期待無視 | 質問の字面のみ満たし、具体的な情報を求める含意に応えない。 |
+| 43 | 1225 | 質問無視 | 行ったかという質問への回答がない。 |
+| 31 | 870 | 誤情報 | 曲の歌手と会話の対象が一致しない。 |
+| 57 | 1615 | 話題遷移エラー | 気遣いと無関係な話題へ突然転換。 |
+| 70 | 2005 | 情報不足 | 対象や評価に対する具体的応答が不足。 |
+| 85 | 2395 | 自己矛盾 | 直前の自身の暑さの発言を後続で否定。 |
+| 112 | 3175 | 相手の発話との矛盾 | 相手が飲むと明言した内容を否定する前提。 |
+| 119 | 3370 | 繰り返し | 前の回答を繰り返し、相手の気遣いに反応しない。 |
+| 131 | 3760 | 常識欠如 | 祝意が通常期待される報告に逆の反応。文脈次第で例外あり。 |
+正答はこの先行記録保存・再取得後に照合する。
